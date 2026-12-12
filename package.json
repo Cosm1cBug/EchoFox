@@ -173,7 +173,7 @@
     "protobufjs": "^7.6.4"
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
+    "eslint": "^10.17.0",
     "husky": "^9.1.6",
     "lint-staged": "^17.6.0",
     "prettier": "^3.3.3",
